@@ -1,0 +1,58 @@
+<!-- Experiment 19-20: Accessible College Webpage -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible College Website</title>
+<style>
+body { font-family: Arial; line-height: 1.7; margin: 0; color: #1e293b; background: #f8fafc; }
+a:focus, button:focus { outline: 3px solid #f59e0b; outline-offset: 3px; }
+header, footer { background: #12336b; color: white; text-align: center; padding: 25px; }
+nav { background: #dbeafe; padding: 15px; text-align: center; }
+nav a { margin: 12px; color: #12336b; font-weight: bold; }
+main { max-width: 850px; margin: auto; padding: 25px; }
+section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; }
+button { padding: 12px 20px; background: #12336b; color: white; border: none; cursor: pointer; }
+</style>
+</head>
+<body>
+<a href="#main-content">Skip to main content</a>
+<header>
+    <h1>Accessible Learning Campus</h1>
+    <p>Education for Everyone</p>
+</header>
+<nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#contact">Contact</a>
+</nav>
+<main id="main-content">
+    <section id="about">
+        <h2>About Our College</h2>
+        <p>We believe education should be accessible to everyone.</p>
+        <img src="campus.jpg" alt="College campus building" width="100%">
+    </section>
+    <section id="facilities">
+        <h2>Accessibility Facilities</h2>
+        <ul>
+            <li>Keyboard-friendly navigation</li>
+            <li>Readable text and sufficient contrast</li>
+            <li>Alternative text for images</li>
+            <li>Clear headings and labels</li>
+        </ul>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form action="#">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" required>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2026 Accessible Learning Campus</p>
+</footer>
+</body>
+</html>
