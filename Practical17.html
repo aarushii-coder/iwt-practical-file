@@ -1,0 +1,43 @@
+<!-- Experiment 31-32: CSS Pseudo-Classes and Pseudo-Elements -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Pseudo Elements</title>
+<style>
+body { font-family: Arial; background: #f5f3ff; padding: 30px; }
+.container { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 12px; }
+h1 { color: #6d28d9; }
+h1::after { content: ""; display: block; width: 100px; height: 4px; background: #a78bfa; margin-top: 10px; }
+p::first-letter { font-size: 30px; color: #7c3aed; font-weight: bold; }
+li::marker { color: #7c3aed; }
+button { padding: 12px 20px; background: #7c3aed; color: white; border: none; border-radius: 6px; cursor: pointer; }
+button:hover { background: #4c1d95; }
+input:focus { outline: 2px solid #8b5cf6; }
+a:hover { color: #dc2626; }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>CSS Pseudo Selectors</h1>
+    <p>CSS pseudo-classes define special states of elements, while pseudo-elements style specific parts of elements.</p>
+
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Programming</li>
+        <li>Web Development</li>
+    </ul>
+
+    <h2>Hover Example</h2>
+    <button>Hover Over Me</button>
+
+    <h2>Focus Example</h2>
+    <input type="text" placeholder="Click here to type">
+
+    <p><a href="#">Visit Example Link</a></p>
+</div>
+</body>
+</html>
