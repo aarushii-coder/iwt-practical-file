@@ -1,0 +1,53 @@
+<!-- Experiment 25-26: Product and Service Card Layout -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Cards</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial; background: #f1f5f9; margin: 0; padding: 30px; }
+h1 { text-align: center; color: #1e293b; }
+.products { max-width: 1000px; margin: 30px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; }
+.card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px #0002; transition: transform .3s; }
+.card:hover { transform: translateY(-7px); }
+.card img { width: 100%; height: 180px; object-fit: cover; }
+.content { padding: 20px; }
+.price { color: #15803d; font-size: 20px; font-weight: bold; }
+button { background: #2563eb; color: white; padding: 11px 18px; border: none; border-radius: 5px; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Our Products</h1>
+<div class="products">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30c?w=500" alt="Headphones">
+        <div class="content">
+            <h2>Headphones</h2>
+            <p>High-quality audio experience.</p>
+            <p class="price">₹1,499</p>
+            <button type="button">View Product</button>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+        <div class="content">
+            <h2>Smart Watch</h2>
+            <p>Stylish and modern smartwatch.</p>
+            <p class="price">₹2,499</p>
+            <button type="button">View Product</button>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoes">
+        <div class="content">
+            <h2>Sports Shoes</h2>
+            <p>Comfortable everyday footwear.</p>
+            <p class="price">₹1,999</p>
+            <button type="button">View Product</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
