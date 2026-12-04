@@ -1,0 +1,35 @@
+<!-- Experiment 33-34: CSS Transforms, Transitions and Animations -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Animation</title>
+<style>
+body { font-family: Arial; background: #ecfeff; text-align: center; padding: 30px; }
+h1 { color: #0e7490; }
+.container { display: flex; justify-content: center; flex-wrap: wrap; gap: 35px; margin-top: 60px; }
+.box { width: 130px; height: 130px; background: #06b6d4; border-radius: 12px; display: grid; place-items: center; color: white; font-weight: bold; transition: transform .4s, background .4s; }
+.box:hover { transform: rotate(10deg) scale(1.15); background: #155e75; }
+.moving { animation: move 2s infinite alternate ease-in-out; }
+@keyframes move {
+    from { transform: translateY(0); }
+    to { transform: translateY(-30px); }
+}
+.spinning { animation: spin 3s linear infinite; }
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+</style>
+</head>
+<body>
+<h1>CSS Transform and Animation</h1>
+<p>Hover over the boxes to see transition effects.</p>
+<div class="container">
+    <div class="box">Hover Me</div>
+    <div class="box moving">Moving Box</div>
+    <div class="box spinning">Spin</div>
+</div>
+</body>
+</html>
