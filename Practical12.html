@@ -1,0 +1,39 @@
+<!-- Experiment 23-24: Student Profile Using CSS Selectors -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+<style>
+body { font-family: Arial; background: #fce7f3; padding: 30px; }
+.profile { max-width: 600px; margin: auto; background: white; padding: 30px; border-radius: 15px; }
+h1 { color: #be185d; text-align: center; }
+.student { background: #fdf2f8; padding: 15px; border-radius: 8px; }
+#college { color: #7e22ce; font-weight: bold; }
+p { line-height: 1.7; }
+.profile p:first-of-type { color: #334155; }
+h2 { color: #9d174d; }
+</style>
+</head>
+<body>
+<div class="profile">
+    <h1>Student Profile</h1>
+    <div class="student">
+        <h2>Aarushi Gupta</h2>
+        <p>Course: B.Tech Computer Science Engineering</p>
+        <p id="college">College: Chitkara University</p>
+        <p>Year: First Year</p>
+    </div>
+    <h2>About Me</h2>
+    <p>I am a student interested in programming, technology and creative learning.</p>
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>C Programming</li>
+        <li>Problem Solving</li>
+    </ul>
+</div>
+</body>
+</html>
