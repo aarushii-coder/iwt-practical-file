@@ -1,0 +1,61 @@
+<!-- Experiment 11-12: Student Registration Form -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<style>
+body { font-family: Arial; background: #e0f2fe; padding: 25px; }
+form { max-width: 550px; margin: auto; background: white; padding: 30px; border-radius: 12px; }
+h1 { text-align: center; color: #0369a1; }
+label { display: block; margin: 14px 0 6px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 11px; box-sizing: border-box; border: 1px solid #cbd5e1; border-radius: 6px; }
+.radio input, .check input { width: auto; }
+button { width: 100%; padding: 13px; background: #0284c7; color: white; border: none; border-radius: 6px; margin-top: 20px; cursor: pointer; }
+button:hover { background: #0369a1; }
+</style>
+</head>
+<body>
+<form action="#" method="post">
+    <h1>Student Registration</h1>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+
+    <label>Gender</label>
+    <div class="radio">
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+    </div>
+
+    <label for="course">Select Course</label>
+    <select id="course" name="course" required>
+        <option value="">Choose a course</option>
+        <option>B.Tech CSE</option>
+        <option>B.Tech IT</option>
+        <option>BCA</option>
+        <option>MCA</option>
+    </select>
+
+    <label for="address">Address</label>
+    <textarea id="address" name="address" rows="4"></textarea>
+
+    <div class="check">
+        <input type="checkbox" required> I agree to the terms and conditions.
+    </div>
+
+    <button type="submit">Register</button>
+</form>
+</body>
+</html>
