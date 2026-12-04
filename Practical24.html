@@ -1,0 +1,77 @@
+<!-- Experiment 41-44: Browser Compatibility and Website Performance Optimization -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Responsive college event website optimized for different browsers and screen sizes.">
+<title>Optimized College Event Website</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f8fafc; color: #1e293b; }
+header { background: #312e81; color: white; padding: 40px 20px; text-align: center; }
+nav { background: #4338ca; padding: 15px; text-align: center; }
+nav a { color: white; text-decoration: none; margin: 12px; }
+.container { max-width: 1100px; margin: 30px auto; padding: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.card { background: white; border-radius: 10px; padding: 20px; box-shadow: 0 3px 12px #0001; }
+.card img { width: 100%; height: 170px; object-fit: cover; border-radius: 8px; }
+h2 { color: #4338ca; }
+footer { background: #312e81; color: white; text-align: center; padding: 20px; }
+@media(max-width: 600px) {
+    header { padding: 25px 10px; }
+    nav a { display: inline-block; margin: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>College Event 2026</h1>
+    <p>Celebrate Creativity and Innovation</p>
+</header>
+
+<nav>
+    <a href="#events">Events</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main class="container">
+    <section id="about">
+        <h2>About Our Event</h2>
+        <p>Experience exciting activities, competitions and cultural performances.</p>
+    </section>
+
+    <section id="events">
+        <h2>Our Events</h2>
+        <div class="grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Students working on computers" loading="lazy">
+                <h3>Tech Competition</h3>
+                <p>Showcase your technical knowledge.</p>
+            </article>
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600" alt="Live music event" loading="lazy">
+                <h3>Music Festival</h3>
+                <p>Enjoy music and entertainment.</p>
+            </article>
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600" alt="Students at a university event" loading="lazy">
+                <h3>Student Activities</h3>
+                <p>Participate in fun activities.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: events@example.com</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 College Event Website</p>
+</footer>
+</body>
+</html>
