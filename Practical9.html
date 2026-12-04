@@ -1,0 +1,61 @@
+<!-- Experiment 17-18: College Student Portal -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial; background: #f1f5f9; }
+header { background: #1e3a8a; color: white; padding: 22px; text-align: center; }
+nav { background: #172554; padding: 15px; display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+nav a { color: white; text-decoration: none; }
+.container { max-width: 1000px; margin: 25px auto; padding: 15px; }
+.welcome { background: white; padding: 25px; border-radius: 10px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 20px; }
+.card { background: white; padding: 25px; border-radius: 10px; border-left: 5px solid #2563eb; }
+.card h3 { color: #1d4ed8; }
+footer { text-align: center; padding: 20px; color: #64748b; }
+</style>
+</head>
+<body>
+<header>
+    <h1>College Student Portal</h1>
+    <p>Welcome to Your Academic Dashboard</p>
+</header>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#notices">Notices</a>
+</nav>
+<div class="container">
+    <section class="welcome" id="home">
+        <h2>Hello, Student!</h2>
+        <p>Welcome to your college portal. Access your academic information here.</p>
+    </section>
+    <div class="cards">
+        <div class="card" id="courses">
+            <h3>My Courses</h3>
+            <p>Programming, Mathematics and Web Technologies.</p>
+        </div>
+        <div class="card" id="attendance">
+            <h3>Attendance</h3>
+            <p>View your class attendance records.</p>
+        </div>
+        <div class="card" id="notices">
+            <h3>Latest Notices</h3>
+            <p>Check examination schedules and college updates.</p>
+        </div>
+        <div class="card">
+            <h3>Assignments</h3>
+            <p>View your pending and completed assignments.</p>
+        </div>
+    </div>
+</div>
+<footer>
+    <p>&copy; 2026 College Student Portal</p>
+</footer>
+</body>
+</html>
