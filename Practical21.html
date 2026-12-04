@@ -1,0 +1,72 @@
+<!-- Experiment 37-38: Bootstrap Student Portal -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootstrap Student Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body { background: #f1f5f9; }
+.dashboard-card { border: none; border-radius: 12px; box-shadow: 0 3px 12px #0001; height: 100%; }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Student Portal</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5" id="dashboard">
+    <h1 class="mb-2">Welcome, Student!</h1>
+    <p class="text-secondary">Your academic dashboard</p>
+
+    <div class="row g-4 mt-2" id="courses">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dashboard-card p-4">
+                <h4 class="text-primary">My Courses</h4>
+                <p>View your enrolled subjects and course details.</p>
+                <a href="#" class="btn btn-primary">View Courses</a>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dashboard-card p-4">
+                <h4 class="text-success">Attendance</h4>
+                <p>Keep track of your class attendance.</p>
+                <a href="#" class="btn btn-success">View Attendance</a>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dashboard-card p-4">
+                <h4 class="text-warning">Assignments</h4>
+                <p>Check your academic assignments.</p>
+                <a href="#" class="btn btn-warning">View Assignments</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card p-4 mt-4" id="contact">
+        <h3>Contact Information</h3>
+        <p>Email: student@example.com</p>
+    </div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3">
+    &copy; 2026 Student Portal
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
